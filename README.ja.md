@@ -61,6 +61,25 @@ pnpm run test
 - `clear Jotai bridge plan`: 拡張インスタンス内のplanを消去します。
 - `normalized JSON [VALUE]`: JSON値を正規化して返します。
 
+## ライブラリー入口（`/jotai-bridge`）
+
+ブロックを使わずに、同じbridge planを作って読むには `@kubohiroya/turbowarp-jotai-adapter/jotai-bridge` を使います。ホストやテストから使えます。
+
+| 公開名 | 内容 |
+|---|---|
+| `createEmptyPlan()` | `formatVersion: 1` で、atom・値・actionがない空のplan |
+| `createAtomDefinition(id, defaultValue, {label, writable, tags})` | atom定義を作る。`label` の既定はID、`writable` の既定は `true`、`tags` は並べ替えて保持する。この3項目はブロックからは設定できない |
+| `createSetAtomAction(atomId, value)` | `jotai.setAtom` のaction envelope |
+| `defineAtom(plan, atom)` | atomを追加または置き換え、snapshotの値を既定値に戻す |
+| `applyAction(plan, action)` | 値を設定し、actionをログに追加する。未定義のatomは、既定値 `null` で先に定義する |
+| `getAtomValue(plan, atomId)` | snapshotの値。未定義のatomは `null` |
+| `parseJsonValue(text)` / `serializeJsonValue(value)` | JSON値の読み込みと文字列化。有限でない数値やJSONにならない値は `TypeError` |
+| `serializePlan(plan)` | planを、2スペースのインデントと末尾の改行つきのJSON文字列にする。atomとsnapshotのキーはID順 |
+| `normalizeAtomId(id)` | IDをtrimし、英字で始まり英数字・`_`・`.`・`:`・`-` だけでなければ `TypeError` |
+| `JOTAI_BRIDGE_FORMAT_VERSION` | `1` |
+
+planのJSON構造は [docs/architecture.ja.md](docs/architecture.ja.md) にあります。
+
 ## Reactパッケージとの関係
 
 Reactコンポーネントのmount、MUIなどのリッチGUI部品、Vite dev相当のbundle生成は、このパッケージの責務ではありません。それらはReact連携パッケージが担当し、このパッケージは「状態をどう表現し、どう受け渡すか」に集中します。

@@ -133,6 +133,25 @@ Parses a JSON value and returns its canonical JSON representation.
 
 <!-- END GENERATED BLOCKS -->
 
+## Library entry (`/jotai-bridge`)
+
+A host or test can build and read the same bridge plan without blocks through `@kubohiroya/turbowarp-jotai-adapter/jotai-bridge`:
+
+| Export | Purpose |
+|---|---|
+| `createEmptyPlan()` | A plan with `formatVersion: 1`, no atoms, no values and no actions |
+| `createAtomDefinition(id, defaultValue, {label, writable, tags})` | An atom definition. `label` defaults to the ID, `writable` to `true`, and `tags` is sorted. The blocks cannot set these three fields |
+| `createSetAtomAction(atomId, value)` | The `jotai.setAtom` action envelope |
+| `defineAtom(plan, atom)` | Adds or replaces an atom and resets its snapshot value to the default |
+| `applyAction(plan, action)` | Sets the value and appends the action to the log. An unknown atom is defined first with default `null` |
+| `getAtomValue(plan, atomId)` | The snapshot value, or `null` for an unknown atom |
+| `parseJsonValue(text)` / `serializeJsonValue(value)` | Parse and serialize a JSON value; non-finite numbers and non-JSON values throw `TypeError` |
+| `serializePlan(plan)` | The plan as JSON text with two-space indent and a trailing newline. Atoms and snapshot keys are sorted by ID |
+| `normalizeAtomId(id)` | Trims the ID and throws `TypeError` unless it starts with a letter and uses only letters, digits, `_`, `.`, `:` and `-` |
+| `JOTAI_BRIDGE_FORMAT_VERSION` | `1` |
+
+The plan JSON shape is described in [docs/architecture.ja.md](docs/architecture.ja.md).
+
 ## Architecture
 
 The package separates three layers:
