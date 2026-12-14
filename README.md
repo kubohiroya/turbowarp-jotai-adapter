@@ -35,7 +35,7 @@ This package is not meant to squeeze complex React/Jotai programming into blocks
 The package is version-pinned when used from another toolchain:
 
 ```bash
-pnpm add --save-exact @kubohiroya/turbowarp-jotai-adapter@0.9.4
+pnpm add --save-exact @kubohiroya/turbowarp-jotai-adapter@0.9.5
 ```
 
 ## Requirements and safety
