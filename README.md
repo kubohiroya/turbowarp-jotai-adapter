@@ -15,6 +15,7 @@ TurboWarp Jotai Adapter is an experimental TurboWarp extension package for descr
 [**Open the demo in TurboWarp Editor**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-jotai-adapter%2Fsamples%2Fatom-value-and-plan.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-jotai-adapter/samples/atom-value-and-plan.sb3)
 
 Choose **Allow** and click the green flag.
+The sample changes the value with `defineAtom`, `setAtomValue` and `atomValueJson`, then shows `planJson`.
 The counter value becomes 1; the plan includes sample-counter check is true.
 
 The full JSON is stored in **Bridge plan JSON**; enable that variable monitor to inspect it.
@@ -29,6 +30,8 @@ Run `pnpm run samples:build` after source/bundle changes and `pnpm run samples:c
 - keeps React component mounting in a separate package;
 - keeps the path open from block programming to TypeScript hooks and state libraries.
 
+This package is not meant to squeeze complex React/Jotai programming into blocks all at once. It is a teaching and prototyping base that bridges from a declarative state model that is easy to handle with blocks to full state management written in TypeScript.
+
 The package is version-pinned when used from another toolchain:
 
 ```bash
@@ -41,7 +44,7 @@ pnpm add --save-exact @kubohiroya/turbowarp-jotai-adapter@0.9.4
 - pnpm through Corepack;
 - TurboWarp custom extension loading.
 
-The MVP only exchanges JSON. A host application must validate bridge JSON before applying it to a real Jotai store, especially when blocks come from untrusted projects.
+The MVP only exchanges JSON. A host application must validate bridge JSON before applying it to a real Jotai store, especially when blocks come from untrusted projects: always check the atom IDs, the JSON values and which action types are allowed. Do not apply JSON received from an untrusted TurboWarp project directly to a production application's state.
 
 ## Installation
 
@@ -154,7 +157,7 @@ A host or test can build and read the same bridge plan without blocks through `@
 | `normalizeAtomId(id)` | Trims the ID and throws `TypeError` unless it starts with a letter and uses only letters, digits, `_`, `.`, `:` and `-` |
 | `JOTAI_BRIDGE_FORMAT_VERSION` | `1` |
 
-The plan JSON shape is described in [docs/architecture.ja.md](docs/architecture.ja.md).
+The plan JSON shape is described in [docs/architecture.md](docs/architecture.md).
 
 ## Architecture
 
@@ -167,7 +170,46 @@ TurboWarp blocks
   -> real Jotai store and TypeScript hooks
 ```
 
-This keeps the block language useful for declarative state descriptions while leaving advanced React and hook logic in TypeScript. See [docs/architecture.ja.md](docs/architecture.ja.md).
+This keeps the block language useful for declarative state descriptions while leaving advanced React and hook logic in TypeScript. See [docs/architecture.md](docs/architecture.md).
+
+## Relationship to the React package
+
+Mounting React components, rich GUI parts such as MUI, and Vite-dev-style bundle generation are not this package's job. The React integration package handles those; this package concentrates on how state is represented and handed over.
+
+The intended division of work is:
+
+```text
+TurboWarp Jotai Adapter
+  builds the atom registry, actions and snapshot with blocks
+
+TurboWarp React Islands
+  embeds React components in HTML and passes bridge JSON as props or initial state
+
+TypeScript hooks
+  implement the real Jotai atoms, derived atoms, side effects and server integration
+```
+
+## Educational positioning
+
+In the book series, this material fits best in volume 6 or in web-only advanced content. After volumes 4 and 5 cover HTTP, HTML, React islands and the path to Cloudflare deployment, it becomes material for rethinking state management as a graph that can be declared with blocks.
+
+The web-side material should not stop at supplementing the book; it should cover the following so that each is useful on its own:
+
+- what an atom graph is;
+- the difference between primitive atoms, derived atoms and actions;
+- what may be expressed with blocks and what should be handed off to TypeScript;
+- how to keep hooks written in VSCode in sync with state definitions made in TurboWarp;
+- the schema validation, migration and permission boundaries needed in production.
+
+## Outside the MVP
+
+- Bundling Jotai itself.
+- Mounting React components.
+- Full expression evaluation for derived atoms.
+- Running async atoms or side effects.
+- Deployment to Cloudflare Workers and similar.
+
+These will be added as separate packages or advanced web material once the JSON contract is stable.
 
 ## Development
 
@@ -183,3 +225,5 @@ pnpm run build
 ## License
 
 SPDX-License-Identifier: MPL-2.0
+
+The standalone extension and the existing library entry `@kubohiroya/turbowarp-jotai-adapter/jotai-bridge` are separate distributions. The library's `dist/jotai-bridge.js` is kept for compatibility.
