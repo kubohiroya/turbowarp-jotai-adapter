@@ -157,7 +157,7 @@ A host or test can build and read the same bridge plan without blocks through `@
 | `normalizeAtomId(id)` | Trims the ID and throws `TypeError` unless it starts with a letter and uses only letters, digits, `_`, `.`, `:` and `-` |
 | `JOTAI_BRIDGE_FORMAT_VERSION` | `1` |
 
-The plan JSON shape is described in [docs/architecture.ja.md](docs/architecture.ja.md).
+The plan JSON shape is described in [docs/architecture.md](docs/architecture.md).
 
 ## Architecture
 
@@ -170,7 +170,7 @@ TurboWarp blocks
   -> real Jotai store and TypeScript hooks
 ```
 
-This keeps the block language useful for declarative state descriptions while leaving advanced React and hook logic in TypeScript. See [docs/architecture.ja.md](docs/architecture.ja.md).
+This keeps the block language useful for declarative state descriptions while leaving advanced React and hook logic in TypeScript. See [docs/architecture.md](docs/architecture.md).
 
 ## Relationship to the React package
 
