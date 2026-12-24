@@ -12,9 +12,9 @@ TurboWarp Jotai Adapter is an experimental TurboWarp extension package for descr
 
 ## Runnable sample
 
-[**Open the demo in TurboWarp Editor**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-jotai-adapter%2Fsamples%2Fatom-value-and-plan.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-jotai-adapter/samples/atom-value-and-plan.sb3)
+[**Open the demo in TurboWarp Plus Editor**](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-jotai-adapter%2Fsamples%2Fatom-value-and-plan.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-jotai-adapter/samples/atom-value-and-plan.sb3)
 
-Choose **Allow** and click the green flag.
+Click the green flag.
 The sample changes the value with `defineAtom`, `setAtomValue` and `atomValueJson`, then shows `planJson`.
 The counter value becomes 1; the plan includes sample-counter check is true.
 
