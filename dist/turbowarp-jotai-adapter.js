@@ -4,7 +4,7 @@
 // By: Hiroya Kubo
 // License: MPL-2.0
 // Unsandboxed: optional
-// Version: 0.9.6
+// Version: 0.9.7
 // Package: @kubohiroya/turbowarp-jotai-adapter
 // Repository: https://github.com/kubohiroya/turbowarp-jotai-adapter
 
