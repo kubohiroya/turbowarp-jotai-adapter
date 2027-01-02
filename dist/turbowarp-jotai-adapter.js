@@ -4,7 +4,7 @@
 // By: Hiroya Kubo
 // License: MPL-2.0
 // Unsandboxed: optional
-// Version: 0.9.7
+// Version: 0.9.8
 // Package: @kubohiroya/turbowarp-jotai-adapter
 // Repository: https://github.com/kubohiroya/turbowarp-jotai-adapter
 
@@ -51,19 +51,6 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 	enumerable: true
 }) : target, mod));
 var __toCommonJS = (mod) => __hasOwnProp.call(mod, "module.exports") ? mod["module.exports"] : __copyProps(__defProp({}, "__esModule", { value: true }), mod);
-//#endregion
-//#region src/config.ts
-var extensionConfig = {
-	id: "kubohiroyajotaiadapter",
-	slug: "turbowarp-jotai-adapter",
-	name: "TurboWarp Jotai Adapter",
-	description: "TurboWarp blocks for producing Jotai bridge JSON.",
-	author: "Hiroya Kubo",
-	license: "MPL-2.0",
-	unsandboxed: "optional",
-	docsURI: "https://kubohiroya.github.io/turbowarp-jotai-adapter/",
-	blockIconURI: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTI4LjAgMjcuMEwyOC4wIDUuME0yOC4wIDI3LjBMNDMuNiAxMS40TTI4LjAgMjcuMEw1MC4wIDI3LjBNMjguMCAyNy4wTDQzLjYgNDIuNk0yOC4wIDI3LjBMMjguMCA0OS4wTTI4LjAgMjcuMEwxMi40IDQyLjZNMjguMCAyNy4wTDYuMCAyNy4wTTI4LjAgMjcuMEwxMi40IDExLjQiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjA0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjguMCAxMC4wTDQwLjAgMTUuMEw0NS4wIDI3LjBMNDAuMCAzOS4wTDI4LjAgNDQuMEwxNi4wIDM5LjBMMTEuMCAyNy4wTDE2LjAgMTUuMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjIuNSAyMWgxMS41bDcgN3YxNC41YTIgMiAwIDAgMS0yIDJIMjIuNWEyIDIgMCAwIDEtMi0yVjIzYTIgMiAwIDAgMSAyLTJ6IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM0IDIxdjdoNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNS41IDMxaDkiIHN0cm9rZT0iIzE2MzA1QyIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjI0LjUiIHk9IjM1LjUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRjJBMzNBIi8+PGNpcmNsZSBjeD0iMzQiIGN5PSIzOSIgcj0iMi4zIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTE0IDBWOC4wIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIuMyA4LjVMNi4xIDYuOUwzLjEgMi45TTE1LjcgOC41TDIxLjkgNi45TDI0LjkgMi45TTEyLjMgMTAuMEw1LjQgOS45TDIuMSA2LjlNMTUuNyAxMC4wTDIyLjYgOS45TDI1LjkgNi45TTEyLjMgMTEuOEw1LjQgMTEuOUwyLjEgMTQuOU0xNS43IDExLjhMMjIuNiAxMS45TDI1LjkgMTQuOU0xMi4zIDEzLjNMNi4xIDE0LjlMMy4xIDE4LjlNMTUuNyAxMy4zTDIxLjkgMTQuOUwyNC45IDE4LjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MzA1QyIgc3Ryb2tlLXdpZHRoPSIxLjA1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjEwLjkiIHI9IjMuNCIgZmlsbD0iIzE2MzA1QyIvPjxjaXJjbGUgY3g9IjE0IiBjeT0iMTUuMSIgcj0iMi4zIiBmaWxsPSIjMTYzMDVDIi8+PC9zdmc+"
-};
 //#endregion
 //#region node_modules/.pnpm/ajv@8.20.0/node_modules/ajv/dist/compile/codegen/code.js
 var require_code$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
@@ -9262,7 +9249,7 @@ var require_fast_uri = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports.fastUri = fastUri;
 }));
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-json.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-json.js
 var JsonSnapshotError = class extends Error {
 	constructor(kind, dataPath) {
 		super("JSON snapshot failed.");
@@ -9324,7 +9311,7 @@ function isJsonRecord(value) {
 	return value !== null && typeof value === "object" && !Array.isArray(value);
 }
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-engine.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-engine.js
 var import_ajv = require_ajv();
 var import__2020 = require__2020();
 var import_dist = /* @__PURE__ */ __toESM(require_dist(), 1);
@@ -9670,7 +9657,7 @@ function compileSchemaBundle(input) {
 	}
 }
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-compose.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-compose.js
 function deepFreeze(value) {
 	if (value !== null && typeof value === "object") {
 		Object.values(value).forEach(deepFreeze);
@@ -9817,25 +9804,29 @@ var jsonValueSchemaBundle = Object.freeze({
 	}
 });
 //#endregion
-//#region src/source-editor.ts
-function sourceBinding(argument, bundle, read, check = read, format = "json", uiSchema) {
-	const compiled = compileSchemaBundle(bundle);
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/source-binding.js
+/**
+* A source argument of one format: it must be readable, fit the schema and pass the extension's own
+* check. What the extension throws never reaches the diagnostics.
+*/
+function sourceTextBinding(options) {
+	const { argument, schemaBundle, read, check = read, format = "json", uiSchema } = options;
+	const compiled = compileSchemaBundle(schemaBundle);
+	const variantId = "default";
 	return {
 		argument,
 		variants: [{
-			variantId: "default",
+			variantId,
 			format,
-			schemaBundle: bundle,
+			schemaBundle,
 			...uiSchema ? { uiSchema } : {}
 		}],
-		decode(source) {
-			return {
-				source,
-				format,
-				variantId: "default",
-				data: read(source)
-			};
-		},
+		decode: (source) => ({
+			source,
+			format,
+			variantId,
+			data: read(source)
+		}),
 		validateSource(source, context) {
 			if (compiled.kind !== "compiled") return {
 				source,
@@ -9857,7 +9848,7 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 									kind: "valid",
 									issues: []
 								};
-							} catch {
+							} catch (_a) {
 								return {
 									kind: "invalid",
 									issues: [{
@@ -9869,7 +9860,7 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 						}
 					})
 				};
-			} catch {
+			} catch (_a) {
 				return {
 					source,
 					result: {
@@ -9881,62 +9872,19 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 		}
 	};
 }
-/**
-* The optional capability keeps legacy hosts and the startup flag safely inactive.
-* Every project load disposes the runtime, which releases the registrations, but the extension
-* stays loaded for the next project, so they are registered again once that project has loaded.
-* Only the returned owner dispose is final.
-*/
-function registerSourceEditors(scratch, definitions) {
-	const host = scratch;
-	const api = host.gui?.blockEditors;
-	if (api?.apiVersion !== 1 || typeof api.registerSourceEditor !== "function") return () => {};
-	const runtime = host.vm?.runtime;
-	const removers = [];
-	let active = true;
-	let released = false;
-	const release = () => {
-		for (const remove of removers.splice(0).reverse()) remove();
-	};
-	const register = () => {
-		try {
-			for (const definition of definitions) removers.push(api.registerSourceEditor.call(api, definition));
-		} catch (error) {
-			release();
-			throw error;
-		}
-	};
-	const releaseForProjectLoad = () => {
-		if (!active || released) return;
-		released = true;
-		release();
-	};
-	const restoreAfterProjectLoad = () => {
-		if (!active || !released) return;
-		try {
-			register();
-			released = false;
-		} catch (error) {
-			console.error("Source editors were not registered again:", error);
-		}
-	};
-	const dispose = () => {
-		if (!active) return;
-		active = false;
-		runtime?.off?.("RUNTIME_DISPOSED", releaseForProjectLoad);
-		runtime?.off?.("PROJECT_LOADED", restoreAfterProjectLoad);
-		release();
-	};
-	try {
-		register();
-		runtime?.on?.("RUNTIME_DISPOSED", releaseForProjectLoad);
-		runtime?.on?.("PROJECT_LOADED", restoreAfterProjectLoad);
-	} catch (error) {
-		dispose();
-		throw error;
-	}
-	return dispose;
-}
+//#endregion
+//#region src/config.ts
+var extensionConfig = {
+	id: "kubohiroyajotaiadapter",
+	slug: "turbowarp-jotai-adapter",
+	name: "TurboWarp Jotai Adapter",
+	description: "TurboWarp blocks for producing Jotai bridge JSON.",
+	author: "Hiroya Kubo",
+	license: "MPL-2.0",
+	unsandboxed: "optional",
+	docsURI: "https://kubohiroya.github.io/turbowarp-jotai-adapter/",
+	blockIconURI: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTI4LjAgMjcuMEwyOC4wIDUuME0yOC4wIDI3LjBMNDMuNiAxMS40TTI4LjAgMjcuMEw1MC4wIDI3LjBNMjguMCAyNy4wTDQzLjYgNDIuNk0yOC4wIDI3LjBMMjguMCA0OS4wTTI4LjAgMjcuMEwxMi40IDQyLjZNMjguMCAyNy4wTDYuMCAyNy4wTTI4LjAgMjcuMEwxMi40IDExLjQiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjA0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjguMCAxMC4wTDQwLjAgMTUuMEw0NS4wIDI3LjBMNDAuMCAzOS4wTDI4LjAgNDQuMEwxNi4wIDM5LjBMMTEuMCAyNy4wTDE2LjAgMTUuMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjIuNSAyMWgxMS41bDcgN3YxNC41YTIgMiAwIDAgMS0yIDJIMjIuNWEyIDIgMCAwIDEtMi0yVjIzYTIgMiAwIDAgMSAyLTJ6IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM0IDIxdjdoNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNS41IDMxaDkiIHN0cm9rZT0iIzE2MzA1QyIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjI0LjUiIHk9IjM1LjUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRjJBMzNBIi8+PGNpcmNsZSBjeD0iMzQiIGN5PSIzOSIgcj0iMi4zIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTE0IDBWOC4wIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIuMyA4LjVMNi4xIDYuOUwzLjEgMi45TTE1LjcgOC41TDIxLjkgNi45TDI0LjkgMi45TTEyLjMgMTAuMEw1LjQgOS45TDIuMSA2LjlNMTUuNyAxMC4wTDIyLjYgOS45TDI1LjkgNi45TTEyLjMgMTEuOEw1LjQgMTEuOUwyLjEgMTQuOU0xNS43IDExLjhMMjIuNiAxMS45TDI1LjkgMTQuOU0xMi4zIDEzLjNMNi4xIDE0LjlMMy4xIDE4LjlNMTUuNyAxMy4zTDIxLjkgMTQuOUwyNC45IDE4LjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MzA1QyIgc3Ryb2tlLXdpZHRoPSIxLjA1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjEwLjkiIHI9IjMuNCIgZmlsbD0iIzE2MzA1QyIvPjxjaXJjbGUgY3g9IjE0IiBjeT0iMTUuMSIgcj0iMi4zIiBmaWxsPSIjMTYzMDVDIi8+PC9zdmc+"
+};
 function createEmptyPlan() {
 	return {
 		formatVersion: 1,
@@ -10035,7 +9983,11 @@ var sourceEditorDefinitions = [{
 		"createSetActionJson",
 		"normalizeValueJson"
 	],
-	bindings: [sourceBinding("VALUE", jsonValueSchemaBundle, parseJsonValue)]
+	bindings: [sourceTextBinding({
+		argument: "VALUE",
+		schemaBundle: jsonValueSchemaBundle,
+		read: parseJsonValue
+	})]
 }].map(({ editorId, opcodes, bindings }) => ({
 	apiVersion: 1,
 	extensionId: extensionConfig.id,
@@ -10048,6 +10000,102 @@ var sourceEditorDefinitions = [{
 		settings: null
 	})
 }));
+//#endregion
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/block-editor-registration.js
+var methods = {
+	fixedInputs: "registerFixedInputEditor",
+	schemaBundles: "registerSchemaBundle",
+	sourceEditors: "registerSourceEditor"
+};
+/** Registers at once, and again for each project until disposed. Kinds that the GUI lacks are left out. */
+function startRegistration(scratch, runtime, definitions) {
+	const { gui = {} } = scratch || {};
+	const api = gui.blockEditors;
+	if (!api || api.apiVersion !== 1) return void 0;
+	const kinds = Object.keys(methods).filter((kind) => definitions[kind] && typeof api[methods[kind]] === "function");
+	if (!kinds.length) return void 0;
+	const events = runtime || {};
+	const removers = [];
+	let registered = false;
+	let disposed = false;
+	let between = false;
+	const release = () => {
+		registered = false;
+		for (const remove of removers.splice(0).reverse()) remove();
+	};
+	const read = () => kinds.map((kind) => [methods[kind], definitions[kind]()]);
+	const add = (groups) => {
+		registered = true;
+		try {
+			for (const [method, group] of groups) for (const definition of group) {
+				const remove = api[method](definition);
+				if (typeof remove !== "function") throw new TypeError("Invalid block editor registration disposer.");
+				removers.push(remove);
+			}
+		} catch (error) {
+			release();
+			throw error;
+		}
+	};
+	const register = () => {
+		if (!disposed && !registered) add(read());
+	};
+	const refresh = () => {
+		if (disposed || between) return;
+		const groups = read();
+		release();
+		add(groups);
+	};
+	const restore = () => {
+		between = false;
+		try {
+			register();
+		} catch (error) {
+			console.error("Block editors were not registered again:", error);
+		}
+	};
+	const suspend = () => {
+		between = true;
+		release();
+	};
+	const dispose = () => {
+		if (disposed) return;
+		disposed = true;
+		if (events.off) {
+			events.off("RUNTIME_DISPOSED", suspend);
+			events.off("PROJECT_LOADED", restore);
+		}
+		release();
+	};
+	try {
+		register();
+		if (events.on) {
+			events.on("RUNTIME_DISPOSED", suspend);
+			events.on("PROJECT_LOADED", restore);
+		}
+	} catch (error) {
+		dispose();
+		throw error;
+	}
+	return {
+		register,
+		refresh,
+		betweenProjects: () => between,
+		dispose
+	};
+}
+/**
+* Registers fixed-input, JSON argument and source editors together, and again for each project,
+* until disposed. An extension that does this itself must stop, or its editors are registered
+* twice. Returns `undefined` when the GUI has none of the given kinds.
+*/
+function registerBlockEditors(scratch, runtime, definitions) {
+	const registration = startRegistration(scratch, runtime, definitions);
+	return registration && {
+		refresh: registration.refresh,
+		dispose: registration.dispose
+	};
+}
 var block_definitions_default = {
 	extensionName: "TurboWarp Jotai Adapter",
 	blocks: [
@@ -10141,10 +10189,10 @@ var blockDefinitions = block_definitions_default.blocks;
 var JotaiBridgeExtension = class {
 	constructor() {
 		this.plan = createEmptyPlan();
-		this.unregisterSourceEditors = registerSourceEditors(Scratch, sourceEditorDefinitions);
+		this.sourceEditors = registerBlockEditors(Scratch, Scratch.vm?.runtime, { sourceEditors: () => sourceEditorDefinitions });
 	}
 	dispose() {
-		this.unregisterSourceEditors();
+		this.sourceEditors?.dispose();
 	}
 	getInfo() {
 		return {
