@@ -2,6 +2,12 @@
   "schemaVersion": 1,
   "productName": "TurboWarp Jotai Adapter",
   "packageType": "extension-package",
+  "author": {
+    "name": "Hiroya Kubo",
+    "email": "hiroya@cuc.ac.jp",
+    "url": "https://github.com/kubohiroya"
+  },
+  "repository": "kubohiroya/turbowarp-jotai-adapter",
   "licensePolicy": "mpl-2.0",
   "readmeLanguages": ["en", "ja"],
   "canonicalReadme": "README.md",
